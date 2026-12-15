@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Yuanhao Zheng"
-description              : "master student @ ZJU"
+description              : " "
 repository               : "Zheng-Yuanhao/zheng-yuanhao.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -28,7 +28,7 @@ author:
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=Vgn_0SEAAAAJ&hl"
-  email            : "yuenhozheng@gmail.com"
+  email            : "zhyh.zheng@gmail.com"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
